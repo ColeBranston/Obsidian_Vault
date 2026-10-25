@@ -46,7 +46,7 @@
 ## Midterms
 Username: cbranst2 · Student #: 251358984
 
-- [ ] **Thu Oct 22, 10:45 am – 12:15 pm** — Midterm (SE 3352A Software Req.)
+- [x] **Thu Oct 22, 10:45 am – 12:15 pm** — Midterm (SE 3352A Software Req.)
 	- Room: Elborn College 2155
 	- Format: MCQs + short answer (modelling questions) — review the sample exam posted
 - [ ] **Sun Oct 25, time TBD (likely after 12:30 pm)** — Midterm, 2 hrs (ECE 4436A Networking)
