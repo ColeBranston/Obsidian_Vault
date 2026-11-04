@@ -1,0 +1,1 @@
+The **sprint backlog** is the subset of the [[Product Backlog]] the team commits to during the current [[Sprint]], with those requirements **broken down into specific tasks** (the sprint's *activities*). A [[Scrum]] artifact that points toward the **Sprint Goal**; built in [[Sprint Planning]].
