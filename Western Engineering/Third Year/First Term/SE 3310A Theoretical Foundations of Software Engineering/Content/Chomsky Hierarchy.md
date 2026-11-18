@@ -38,4 +38,4 @@ flowchart TB
 - Context-free's two abilities — two synchronized blocks and the mirrored copy wwᴿ — are both stack discipline in disguise; Lecture 10 proved that row's ceilings, not just asserted them
 - {aⁿbⁿcⁿ} is now pinned between rows two and three; a Turing machine handles it by [[Crossing-off Strategy|crossing out]] (Lecture 11)
 
-**Names for the top ring (Lecture 13).** "Recursively enumerable" is the classical name for **Turing-recognizable**; the **decidable** ("recursive") languages form a ring inside it — see [[Recognizing vs Deciding]]. Lecture 14 draws the full map.
+**Names for the top ring (Lecture 13).** "Recursively enumerable" is the classical name for **Turing-recognizable**; the **decidable** ("recursive") languages form a ring inside it — see [[Recognizing vs Deciding]]. Lecture 14 draws the full map: [[Language Hierarchy]].
