@@ -70,4 +70,4 @@ Wednesday, November 25. Lecture 19 showed SAT and 3SAT are NP-complete. Today: *
 
 - To prove X NP-complete: (1) X ∈ NP with a certificate + verifier, (2) **known NP-complete ≤ₚ X**, with both directions of correctness and a polynomial-time argument
 - The reduction never solves anything. It only **builds** the new instance
-- Lecture 19 (NP-completeness, Cook–Levin, SAT ≤ₚ 3SAT) has no note yet. Add it from the Nov 23 slides
+- Lecture 19 (NP-completeness, Cook–Levin, SAT ≤ₚ 3SAT): [[19 - NP-Completeness and Polynomial-Time Reductions]]
